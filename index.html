@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Latihan Kuis</title>
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
+  <!-- Google Icon -->
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" />
+  <!-- CSS custom -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header: Judul dan tombol navigasi -->
+  <div class="container d-flex justify-content-between align-items-center mt-4 mb-4">
+    <div>
+      <h1 class="gradient-text">Testimonial</h1>
+      <p>Don't just take our word for it - see what actual users of our service <br> have to say about their experience.</p>
+    </div>
+    <!-- Tombol navigasi  -->
+    <div class="d-flex gap-2">
+      <!-- Panah Kiri -->
+      <button type="button" class="btn btn-custom btn-sm" id="prevBtn">
+        <span class="material-symbols-outlined">arrow_back</span>
+      </button>
+      <!-- Panah Kanan -->
+      <button type="button" class="btn btn-custom btn-sm" id="nextBtn">
+        <span class="material-symbols-outlined">arrow_forward</span>
+      </button>
+    </div>
+  </div>
+
+  <!-- Container buat slider testimonial -->
+  <div class="testimonial-container overflow-hidden px-4">
+    <!-- Slider isi kartu -->
+    <div class="d-flex" id="testimonialSlider">
+      
+      <!-- Kartu 1 -->
+      <div class="card testimonial-card mx-2">
+        <div class="card-body text-center">
+          <p class="card-text">
+            Lorem ipsum dolor sit amet <br> consectetur adipisicing elit. 
+            Quod <br> optio voluptas obcaecati quia aut <br> quidem sapiente eligendi 
+            mollitia sint <br> soluta ipsum, nemo vero dolore <br> quasi expedita et 
+            architecto harum? <br> Accusantium cum alias porro, esse <br> earum impedit 
+            quae laboriosam. <br> Reprehenderit qui sequi earum <br> dolorem velit 
+            quisquam minus magni <br> ullam mollitia natus!
+          </p>
+          <!-- Rating bintang -->
+          <div class="stars mb-2">
+            <span class="material-symbols-outlined text-warning">star</span>
+            <span class="material-symbols-outlined text-warning">star</span>
+            <span class="material-symbols-outlined text-warning">star</span>
+            <span class="material-symbols-outlined">star</span>
+            <span class="material-symbols-outlined">star</span>
+          </div>
+          <!-- Foto profil sama nama -->
+          <img src="https://avatars.pfptown.com/008/thumb-512-minion-6038.webp" 
+               class="rounded-circle mb-2" width="80">
+          <h5 class="fw-bold mb-0">Mbahoon</h5>
+          <small>Photographer</small>
+        </div>
+      </div>
+
+      <!-- Kartu 2 -->
+      <div class="card testimonial-card mx-2">
+        <div class="card-body text-center">
+          <p class="card-text">
+            Lorem ipsum dolor sit amet <br> consectetur adipisicing elit. 
+            Quod <br> optio voluptas obcaecati quia aut <br> quidem sapiente eligendi 
+            mollitia sint <br> soluta ipsum, nemo vero dolore <br> quasi expedita et 
+            architecto harum? <br> Accusantium cum alias porro, esse <br> earum impedit 
+            quae laboriosam. <br> Reprehenderit qui sequi earum <br> dolorem velit 
+            quisquam minus magni <br> ullam mollitia natus!
+          </p>
+          <div class="stars mb-2">
+            <span class="material-symbols-outlined text-warning">star</span>
+            <span class="material-symbols-outlined text-warning">star</span>
+            <span class="material-symbols-outlined text-warning">star</span>
+            <span class="material-symbols-outlined">star</span>
+            <span class="material-symbols-outlined">star</span>
+          </div>
+          <img src="https://avatars.pfptown.com/008/thumb-512-minion-6038.webp" 
+               class="rounded-circle mb-2" width="80">
+          <h5 class="fw-bold mb-0">Mbahoon</h5>
+          <small>Photographer</small>
+        </div>
+      </div>
+
+      <!-- Kartu 3 -->
+      <div class="card testimonial-card mx-2">
+        <div class="card-body text-center">
+          <p class="card-text">
+            Lorem ipsum dolor sit amet <br> consectetur adipisicing elit. 
+            Quod <br> optio voluptas obcaecati quia aut <br> quidem sapiente eligendi 
+            mollitia sint <br> soluta ipsum, nemo vero dolore <br> quasi expedita et 
+            architecto harum? <br> Accusantium cum alias porro, esse <br> earum impedit 
+            quae laboriosam. <br> Reprehenderit qui sequi earum <br> dolorem velit 
+            quisquam minus magni <br> ullam mollitia natus!
+          </p>
+          <div class="stars mb-2">
+            <span class="material-symbols-outlined text-warning">star</span>
+            <span class="material-symbols-outlined text-warning">star</span>
+            <span class="material-symbols-outlined text-warning">star</span>
+            <span class="material-symbols-outlined">star</span>
+            <span class="material-symbols-outlined">star</span>
+          </div>
+          <img src="https://avatars.pfptown.com/008/thumb-512-minion-6038.webp" 
+               class="rounded-circle mb-2" width="80">
+          <h5 class="fw-bold mb-0">Mbahoon</h5>
+          <small>Photographer</small>
+        </div>
+      </div>
+
+      <!-- Kartu 4 -->
+      <div class="card testimonial-card mx-2">
+        <div class="card-body text-center">
+          <p class="card-text">
+            Lorem ipsum dolor sit amet <br> consectetur adipisicing elit. 
+            Quod <br> optio voluptas obcaecati quia aut <br> quidem sapiente eligendi 
+            mollitia sint <br> soluta ipsum, nemo vero dolore <br> quasi expedita et 
+            architecto harum? <br> Accusantium cum alias porro, esse <br> earum impedit 
+            quae laboriosam. <br> Reprehenderit qui sequi earum <br> dolorem velit 
+            quisquam minus magni <br> ullam mollitia natus!
+          </p>
+          <div class="stars mb-2">
+            <span class="material-symbols-outlined text-warning">star</span>
+            <span class="material-symbols-outlined text-warning">star</span>
+            <span class="material-symbols-outlined text-warning">star</span>
+            <span class="material-symbols-outlined">star</span>
+            <span class="material-symbols-outlined">star</span>
+          </div>
+          <img src="https://avatars.pfptown.com/008/thumb-512-minion-6038.webp" 
+               class="rounded-circle mb-2" width="80">
+          <h5 class="fw-bold mb-0">Mbahoon</h5>
+          <small>Photographer</small>
+        </div>
+      </div>
+
+      <!-- Kartu 5 -->
+      <div class="card testimonial-card mx-2">
+        <div class="card-body text-center">
+          <p class="card-text">
+            Lorem ipsum dolor sit amet <br> consectetur adipisicing elit. 
+            Quod <br> optio voluptas obcaecati quia aut <br> quidem sapiente eligendi 
+            mollitia sint <br> soluta ipsum, nemo vero dolore <br> quasi expedita et 
+            architecto harum? <br> Accusantium cum alias porro, esse <br> earum impedit 
+            quae laboriosam. <br> Reprehenderit qui sequi earum <br> dolorem velit 
+            quisquam minus magni <br> ullam mollitia natus!
+          </p>
+          <div class="stars mb-2">
+            <span class="material-symbols-outlined text-warning">star</span>
+            <span class="material-symbols-outlined text-warning">star</span>
+            <span class="material-symbols-outlined text-warning">star</span>
+            <span class="material-symbols-outlined">star</span>
+            <span class="material-symbols-outlined">star</span>
+          </div>
+          <img src="https://avatars.pfptown.com/008/thumb-512-minion-6038.webp" 
+               class="rounded-circle mb-2" width="80">
+          <h5 class="fw-bold mb-0">Mbahoon</h5>
+          <small>Photographer</small>
+        </div>
+      </div>
+
+      <!-- Kartu 6 -->
+      <div class="card testimonial-card mx-2">
+        <div class="card-body text-center">
+          <p class="card-text">
+            Lorem ipsum dolor sit amet <br> consectetur adipisicing elit. 
+            Quod <br> optio voluptas obcaecati quia aut <br> quidem sapiente eligendi 
+            mollitia sint <br> soluta ipsum, nemo vero dolore <br> quasi expedita et 
+            architecto harum? <br> Accusantium cum alias porro, esse <br> earum impedit 
+            quae laboriosam. <br> Reprehenderit qui sequi earum <br> dolorem velit 
+            quisquam minus magni <br> ullam mollitia natus!
+          </p>
+          <div class="stars mb-2">
+            <span class="material-symbols-outlined text-warning">star</span>
+            <span class="material-symbols-outlined text-warning">star</span>
+            <span class="material-symbols-outlined text-warning">star</span>
+            <span class="material-symbols-outlined">star</span>
+            <span class="material-symbols-outlined">star</span>
+          </div>
+          <img src="https://avatars.pfptown.com/008/thumb-512-minion-6038.webp" 
+               class="rounded-circle mb-2" width="80">
+          <h5 class="fw-bold mb-0">Mbahoon</h5>
+          <small>Photographer</small>
+        </div>
+      </div>
+
+      <!-- Kartu 7 -->
+      <div class="card testimonial-card mx-2">
+        <div class="card-body text-center">
+          <p class="card-text">
+            Lorem ipsum dolor sit amet <br> consectetur adipisicing elit. 
+            Quod <br> optio voluptas obcaecati quia aut <br> quidem sapiente eligendi 
+            mollitia sint <br> soluta ipsum, nemo vero dolore <br> quasi expedita et 
+            architecto harum? <br> Accusantium cum alias porro, esse <br> earum impedit 
+            quae laboriosam. <br> Reprehenderit qui sequi earum <br> dolorem velit 
+            quisquam minus magni <br> ullam mollitia natus!
+          </p>
+          <div class="stars mb-2">
+            <span class="material-symbols-outlined text-warning">star</span>
+            <span class="material-symbols-outlined text-warning">star</span>
+            <span class="material-symbols-outlined text-warning">star</span>
+            <span class="material-symbols-outlined">star</span>
+            <span class="material-symbols-outlined">star</span>
+          </div>
+          <img src="https://avatars.pfptown.com/008/thumb-512-minion-6038.webp" 
+               class="rounded-circle mb-2" width="80">
+          <h5 class="fw-bold mb-0">Mbahoon</h5>
+          <small>Photographer</small>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <script>
+  // Script buat ngatur slider kiri dan kanan
+  const slider = document.getElementById("testimonialSlider");
+  const prevBtn = document.getElementById("nextBtn");
+  const nextBtn = document.getElementById("prevBtn");
+
+  let translateX = 0;
+  const cardWidth = 340; // Lebar kartu sesuai CSS
+  const cards = slider.querySelectorAll(".testimonial-card").length;
+  const container = document.querySelector(".testimonial-container");
+  const visibleCards = Math.floor(container.offsetWidth / cardWidth);
+
+  const maxTranslate = -(cards - visibleCards) * cardWidth;
+
+  function updateSlider() {
+    slider.style.transform = `translateX(${translateX}px)`;
+    slider.style.transition = "transform 0.5s ease";
+  }
+
+  nextBtn.addEventListener("click", () => {
+    if (translateX > maxTranslate) {
+      translateX -= cardWidth;
+      if (translateX < maxTranslate) translateX = maxTranslate;
+      updateSlider();
+    }
+  });
+
+  prevBtn.addEventListener("click", () => {
+    if (translateX < 0) {
+      translateX += cardWidth;
+      if (translateX > 0) translateX = 0;
+      updateSlider();
+    }
+  });
+
+  updateSlider();
+</script>
+</body>
+</html>

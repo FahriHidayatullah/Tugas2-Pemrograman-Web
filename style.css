@@ -1,0 +1,60 @@
+body {
+  background-color: #1A1A1A; /* Warna background utama sesuai ketentuan*/
+  font-family: 'Poppins', sans-serif; /* Font utama sesuai ketentuan*/
+  color: #e3e3e3; /* Warna default teks */
+  position: relative;
+  overflow-x: hidden; /* Supaya nggak bisa scroll horizontal */
+}
+
+.gradient-text {
+  /* Efek gradasi khusus untuk teks judul */
+  background: linear-gradient(to right, #5F30F8, #FC8867);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  font-weight: 700;
+}
+
+.testimonial-card {
+  /* Styling khusus untuk kartu testimonial */
+  background: rgba(33,33,33, 0.6); 
+  border: none;
+  border-radius: 15px; /* Supaya sudut melengkung */
+  min-width: 340px; /* Ukuran minimal kartu (sinkron sama script JS) */
+  color: #e3e3e3;
+  transition: transform 0.2s ease;
+}
+
+.testimonial-card:hover {
+  transform: translateY(-5px); /* Efek hover: kartu agak naik */
+}
+
+.btn-custom {
+  /* Tombol navigasi custom (panah kanan & kiri) */
+  background-color: #2D272A;
+  border: none;
+  transition: transform 0.1s ease, background-color 0.3s ease;
+  color: #e3e3e3;
+}
+
+.btn-custom:hover {
+  background-color: rgba(43,39,41, 0.7); /* Warnanya berubah pas hover */
+}
+
+.btn-custom:active {
+  transform: scale(0.9); /* Efek klik: tombol mengecil sebentar */
+}
+
+/* Efek radial gradient di bagian bawah layar */
+body::after {
+  content: "";
+  position: absolute;
+  bottom: -100px;
+  right: -150px;
+  width: 500px;
+  height: 500px;
+  background: radial-gradient(circle, #5F30F8, #FC8867);
+  filter: blur(120px);
+  opacity: 0.5;
+  z-index: -1; /* Supaya efeknya ada di belakang konten */
+}
